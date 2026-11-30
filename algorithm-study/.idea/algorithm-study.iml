@@ -61,6 +61,9 @@
       <sourceFolder url="file://$MODULE_DIR$/daily/2026-11-25/부대복귀" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/daily/2026-11-26/숫자 변환하기" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/daily/2026-11-26/캐시" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/daily/2026-11-27/공원 산책" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/daily/2026-11-27/호텔 대실" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/daily/2026-11-27/리코쳇 로봇" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
